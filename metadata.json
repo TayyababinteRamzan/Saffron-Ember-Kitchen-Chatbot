@@ -1,0 +1,6 @@
+{
+  "name": "Saffron & Ember Kitchen & Catering",
+  "description": "Desi Pakistani kitchen and affordable catering featuring Biryani, Chicken Karahi, BBQ, Daal & Sabzi, interactive culinary concierge in PKR, dish photography, and persistent admin knowledge base.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
